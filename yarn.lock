@@ -2946,9 +2946,9 @@ core-js-compat@^3.21.0, core-js-compat@^3.22.1, core-js-compat@^3.8.3:
     semver "7.0.0"
 
 core-js@^3.8.3:
-  version "3.23.2"
-  resolved "https://registry.yarnpkg.com/core-js/-/core-js-3.23.2.tgz#e07a60ca8b14dd129cabdc3d2551baf5a01c76f0"
-  integrity sha512-ELJOWxNrJfOH/WK4VJ3Qd+fOqZuOuDNDJz0xG6Bt4mGg2eO/UT9CljCrbqDGovjLKUrGajEEBcoTOc0w+yBYeQ==
+  version "3.52.0"
+  resolved "https://registry.yarnpkg.com/core-js/-/core-js-3.52.0.tgz#1a5141b7c683adc86c055e1f5a8c4bfd8192733b"
+  integrity sha512-mlIMGqd1XxzbdIJzEYnhj5V/z4ciyZ4V4xsw13z2ZINqviuET66XPGcqsUIWd4pcu7DIc9Ar/p9iwZV6PNDviA==
 
 core-util-is@1.0.2:
   version "1.0.2"
